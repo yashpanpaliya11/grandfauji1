@@ -1,0 +1,471 @@
+{
+  "summary": {
+    "originalTotalSizeBytes": 27972069,
+    "optimizedTotalSizeBytes": 6353913,
+    "savingsBytes": 21618156,
+    "savingsPercentage": 77.28
+  },
+  "assets": [
+    {
+      "name": "gallery_1.avif",
+      "originalName": "gallery_1.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_1.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 1906615,
+      "optimizedSize": 88489,
+      "width": "876",
+      "height": "1402",
+      "status": "active"
+    },
+    {
+      "name": "gallery_2.avif",
+      "originalName": "gallery_2.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_2.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 2419443,
+      "optimizedSize": 195806,
+      "width": "862",
+      "height": "1416",
+      "status": "active"
+    },
+    {
+      "name": "gallery_3.avif",
+      "originalName": "gallery_3.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_3.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 2402905,
+      "optimizedSize": 175533,
+      "width": "890",
+      "height": "1478",
+      "status": "active"
+    },
+    {
+      "name": "gallery_4.avif",
+      "originalName": "gallery_4.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_4.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 2487945,
+      "optimizedSize": 227805,
+      "width": "962",
+      "height": "1506",
+      "status": "active"
+    },
+    {
+      "name": "gallery_5.avif",
+      "originalName": "gallery_5.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_5.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 2473036,
+      "optimizedSize": 253352,
+      "width": "1056",
+      "height": "1534",
+      "status": "active"
+    },
+    {
+      "name": "gallery_6.avif",
+      "originalName": "gallery_6.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_6.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 2199504,
+      "optimizedSize": 119301,
+      "width": "1038",
+      "height": "1478",
+      "status": "active"
+    },
+    {
+      "name": "gallery_7.avif",
+      "originalName": "gallery_7.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_7.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 2444733,
+      "optimizedSize": 234419,
+      "width": "978",
+      "height": "1450",
+      "status": "active"
+    },
+    {
+      "name": "gallery_8.avif",
+      "originalName": "gallery_8.png",
+      "type": "image/avif",
+      "path": "src/assets/images/gallery/gallery_8.avif",
+      "usedIn": [
+        "Loader.tsx",
+        "Gallery.tsx"
+      ],
+      "originalSize": 2517096,
+      "optimizedSize": 215918,
+      "width": "1004",
+      "height": "1462",
+      "status": "active"
+    },
+    {
+      "name": "dish_butter_chicken_1782755509797.avif",
+      "originalName": "dish_butter_chicken_1782755509797.jpg",
+      "type": "image/avif",
+      "path": "src/assets/images/dish_butter_chicken_1782755509797.avif",
+      "usedIn": [
+        "SpecialDishes.tsx"
+      ],
+      "originalSize": 747141,
+      "optimizedSize": 151446,
+      "width": "848",
+      "height": "1264",
+      "status": "active"
+    },
+    {
+      "name": "dish_dal_makhani_1782755493869.avif",
+      "originalName": "dish_dal_makhani_1782755493869.jpg",
+      "type": "image/avif",
+      "path": "src/assets/images/dish_dal_makhani_1782755493869.avif",
+      "usedIn": [
+        "SpecialDishes.tsx"
+      ],
+      "originalSize": 713283,
+      "optimizedSize": 128226,
+      "width": "848",
+      "height": "1264",
+      "status": "active"
+    },
+    {
+      "name": "dish_garlic_naan_1782755560760.avif",
+      "originalName": "dish_garlic_naan_1782755560760.jpg",
+      "type": "image/avif",
+      "path": "src/assets/images/dish_garlic_naan_1782755560760.avif",
+      "usedIn": [
+        "SpecialDishes.tsx"
+      ],
+      "originalSize": 917444,
+      "optimizedSize": 270013,
+      "width": "848",
+      "height": "1264",
+      "status": "active"
+    },
+    {
+      "name": "dish_paneer_tikka_1782755548521.avif",
+      "originalName": "dish_paneer_tikka_1782755548521.jpg",
+      "type": "image/avif",
+      "path": "src/assets/images/dish_paneer_tikka_1782755548521.avif",
+      "usedIn": [
+        "SpecialDishes.tsx"
+      ],
+      "originalSize": 734756,
+      "optimizedSize": 141509,
+      "width": "848",
+      "height": "1264",
+      "status": "active"
+    },
+    {
+      "name": "dish_rogan_josh_1782755534882.avif",
+      "originalName": "dish_rogan_josh_1782755534882.jpg",
+      "type": "image/avif",
+      "path": "src/assets/images/dish_rogan_josh_1782755534882.avif",
+      "usedIn": [
+        "SpecialDishes.tsx"
+      ],
+      "originalSize": 765512,
+      "optimizedSize": 169077,
+      "width": "848",
+      "height": "1264",
+      "status": "active"
+    },
+    {
+      "name": "dish_tandoori_chicken_1782755521593.avif",
+      "originalName": "dish_tandoori_chicken_1782755521593.jpg",
+      "type": "image/avif",
+      "path": "src/assets/images/dish_tandoori_chicken_1782755521593.avif",
+      "usedIn": [
+        "SpecialDishes.tsx"
+      ],
+      "originalSize": 784071,
+      "optimizedSize": 171407,
+      "width": "848",
+      "height": "1264",
+      "status": "active"
+    },
+    {
+      "name": "hero_ambiance_1782755588375.avif",
+      "originalName": "hero_ambiance_1782755588375.jpg",
+      "type": "image/avif",
+      "path": "src/assets/images/hero_ambiance_1782755588375.avif",
+      "usedIn": [
+        "Hero.tsx"
+      ],
+      "originalSize": 865885,
+      "optimizedSize": 218912,
+      "width": "1376",
+      "height": "768",
+      "status": "active"
+    },
+    {
+      "name": "hero-background.mp4",
+      "originalName": "hero-background.mp4",
+      "type": "video/mp4",
+      "path": "public/videos/hero-background.mp4",
+      "usedIn": [
+        "Hero.tsx",
+        "Loader.tsx"
+      ],
+      "originalSize": 3592700,
+      "optimizedSize": 3592700,
+      "width": "1280",
+      "height": "720",
+      "status": "active"
+    },
+    {
+      "name": "custom_0.png",
+      "originalName": "custom_0.png",
+      "type": "image/png",
+      "path": "src/assets/images/custom_0.png",
+      "usedIn": [],
+      "originalSize": 3491064,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "custom_1.png",
+      "originalName": "custom_1.png",
+      "type": "image/png",
+      "path": "src/assets/images/custom_1.png",
+      "usedIn": [],
+      "originalSize": 3633930,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "custom_2.png",
+      "originalName": "custom_2.png",
+      "type": "image/png",
+      "path": "src/assets/images/custom_2.png",
+      "usedIn": [],
+      "originalSize": 3645571,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_1.png",
+      "originalName": "gallery_1.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_1.png",
+      "usedIn": [],
+      "originalSize": 3491064,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_2.png",
+      "originalName": "gallery_2.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_2.png",
+      "usedIn": [],
+      "originalSize": 3633930,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_3.png",
+      "originalName": "gallery_3.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_3.png",
+      "usedIn": [],
+      "originalSize": 3645571,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_4.png",
+      "originalName": "gallery_4.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_4.png",
+      "usedIn": [],
+      "originalSize": 3659991,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_5.png",
+      "originalName": "gallery_5.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_5.png",
+      "usedIn": [],
+      "originalSize": 3645209,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_6.png",
+      "originalName": "gallery_6.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_6.png",
+      "usedIn": [],
+      "originalSize": 3678353,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_7.png",
+      "originalName": "gallery_7.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_7.png",
+      "usedIn": [],
+      "originalSize": 3666122,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "gallery_8.png",
+      "originalName": "gallery_8.png",
+      "type": "image/png",
+      "path": "src/assets/images/gallery/gallery_8.png",
+      "usedIn": [],
+      "originalSize": 3663766,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-1.png",
+      "originalName": "loading-img-1.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-1.png",
+      "usedIn": [],
+      "originalSize": 3645199,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-2.png",
+      "originalName": "loading-img-2.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-2.png",
+      "usedIn": [],
+      "originalSize": 3678353,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-3.png",
+      "originalName": "loading-img-3.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-3.png",
+      "usedIn": [],
+      "originalSize": 3666126,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-4.png",
+      "originalName": "loading-img-4.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-4.png",
+      "usedIn": [],
+      "originalSize": 3663766,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-5.png",
+      "originalName": "loading-img-5.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-5.png",
+      "usedIn": [],
+      "originalSize": 3491064,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-6.png",
+      "originalName": "loading-img-6.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-6.png",
+      "usedIn": [],
+      "originalSize": 3633930,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-7.png",
+      "originalName": "loading-img-7.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-7.png",
+      "usedIn": [],
+      "originalSize": 3645567,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    },
+    {
+      "name": "loading-img-8.png",
+      "originalName": "loading-img-8.png",
+      "type": "image/png",
+      "path": "public/images/loading-img-8.png",
+      "usedIn": [],
+      "originalSize": 3659991,
+      "optimizedSize": 0,
+      "width": "Unknown",
+      "height": "Unknown",
+      "status": "unused"
+    }
+  ]
+}
